@@ -1,0 +1,11 @@
+Stage,TechniqueID,TechniqueName,InScope,Notes
+Initial Access,T1566.002,Phishing: Spearphishing Link,Yes,"Primary vector — GoPhish email campaigns"
+Execution,T1059.001,Command and Scripting Interpreter: PowerShell,No,"Not used — lab simulation only"
+Persistence,T1053.005,Scheduled Task/Job: Scheduled Task,No,"Not used — lab simulation only"
+Privilege Escalation,T1068,Exploitation for Privilege Escalation,No,"Not used — lab simulation only"
+Defense Evasion,T1036.001,Masquerading: Match Legitimate Name,Yes,"Pretexts mimic legitimate communications"
+Credential Access,T1555.001,Credentials from Password Stores,No,"Not used — fabricated creds only"
+Discovery,T1087,Account Discovery,Yes,"OSINT recon on synthetic target"
+Lateral Movement,T1021.001,Remote Services: SMB/Windows Admin Shares,No,"Not used — lab simulation only"
+Collection,T1119,Automated Collection,Yes,"GoPhish event logs captured"
+Exfiltration,T1041,Exfiltration Over C2 Channel,No,"Not used — simulated via campaign data"
