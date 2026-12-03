@@ -1,0 +1,30 @@
+services:
+  mailhog:
+    image: mailhog/mailhog:latest
+    container_name: se-mailhog
+    ports:
+      - "127.0.0.1:1025:1025"
+      - "127.0.0.1:8025:8025"
+    restart: unless-stopped
+
+  gophish:
+    image: gophish/gophish:latest
+    container_name: se-gophish
+    ports:
+      - "127.0.0.1:3333:3333"
+      - "127.0.0.1:8080:8080"
+    environment:
+      - ADMIN_LISTEN_URL=0.0.0.0:3333
+      - ADMIN_USE_TLS=true
+      - ADMIN_TRUSTED_ORIGINS=127.0.0.1:3333,localhost:3333
+      - PHISH_LISTEN_URL=0.0.0.0:8080
+      - PHISH_USE_TLS=false
+      - DB_FILE_PATH=/opt/gophish/data/gophish.db
+    volumes:
+      - gophish-data:/opt/gophish/data
+    depends_on:
+      - mailhog
+    restart: unless-stopped
+
+volumes:
+  gophish-data:

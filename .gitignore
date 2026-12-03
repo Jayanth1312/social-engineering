@@ -1,0 +1,6 @@
+# Private credentials and raw PII (never commit)
+infra/credentials.local.md
+osint/dossier-raw.md
+.venv/
+__pycache__/
+*.pyc
