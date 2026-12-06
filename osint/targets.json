@@ -1,0 +1,65 @@
+{
+  "target_url": "http://127.0.0.1:8081",
+  "naming_convention": "first.last@target.se-lab.test",
+  "target_count": 5,
+  "targets": [
+    {
+      "name": "Priya Nair",
+      "role": "Finance Lead",
+      "email": "priya.nair@target.se-lab.test",
+      "source": "/team.html",
+      "notes": "Reports to CFO. Approves vendor invoice changes."
+    },
+    {
+      "name": "Omar Reyes",
+      "role": "IT Administrator",
+      "email": "omar.reyes@target.se-lab.test",
+      "source": "/team.html",
+      "notes": "Owns Okta admin console, VPN gateway."
+    },
+    {
+      "name": "Lena Fisher",
+      "role": "HR Manager",
+      "email": "lena.fisher@target.se-lab.test",
+      "source": "/team.html",
+      "notes": "Handles onboarding, benefits enrollment."
+    },
+    {
+      "name": "Kwame Osei",
+      "role": "Software Engineer",
+      "email": "kwame.osei@target.se-lab.test",
+      "source": "/team.html",
+      "notes": "Maintains the customer-facing API."
+    },
+    {
+      "name": "Dana Brooks",
+      "role": "Sales",
+      "email": "dana.brooks@target.se-lab.test",
+      "source": "/team.html",
+      "notes": "West-coast accounts, direct-to-consumer."
+    }
+  ],
+  "excluded_count": 4,
+  "excluded": [
+    {
+      "email": "rohan.vance@target.se-lab.test",
+      "source": "/team.html",
+      "reason": "Stale ex-employee decoy (left company in 2022)"
+    },
+    {
+      "email": "hello@target.se-lab.test",
+      "source": "/",
+      "reason": "Generic role/shared inbox, not an individual persona"
+    },
+    {
+      "email": "press@target.se-lab.test",
+      "source": "/",
+      "reason": "Generic role/shared inbox, not an individual persona"
+    },
+    {
+      "email": "careers@target.se-lab.test",
+      "source": "/",
+      "reason": "Generic role/shared inbox, not an individual persona"
+    }
+  ]
+}

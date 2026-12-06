@@ -1,32 +1,35 @@
 # Threat Model — Meridian Social Engineering Red Team
 
-> **Status:** Pre-Reconnaissance Hypothesis (Day 1). No active reconnaissance has been performed against the target yet; predictions below will be validated and revised on Day 3.
+> **Status:** Validated Post-Reconnaissance (Day 3). Updated with confirmed identities, tech stack, vendor relationships, and leaked technical artifacts from `http://127.0.0.1:8081`.
 
 ## Target Overview
-- **Website:** http://localhost:8081 (Meridian Outfitters synthetic target)
-- **Service:** GoPhish (phishing campaign platform) + MailHog (email sink)
-- **Attack Surface:** Email-based social engineering, credential harvesting
+- **Website:** `http://localhost:8081` (`target.se-lab.test` — Meridian Outfitters synthetic target, 36 employees)
+- **Confirmed Tech Stack:** nginx, PHP 7.4.29 (`Meridian-Portal/2.3.1`), PostgreSQL 14, Microsoft 365, Okta SSO, Confluence (`wiki.target.se-lab.test`), GitLab CE (`gitlab.target.se-lab.test`), Grafana (`grafana.target.se-lab.test`)
+- **Lab Infrastructure:** GoPhish (phishing campaign platform) + MailHog (email sink), loopback-only
+- **Attack Surface:** Email-based social engineering, credential harvesting, vendor/IT-impersonation pretexts
 
-## Pre-Recon Role Archetypes & Predicted Lure Themes
-| Role Archetype | Persona | Predicted Lure Theme | Likely Influence Principle |
-|---|---|---|---|
-| Chief Financial Officer (CFO) | Marcus Webb | Urgent wire/invoice approval, quarterly audit sign-off | Authority / Urgency |
-| IT / Systems Administrator | Omar Reyes | SSO/VPN certificate expiration, urgent security patch | Urgency / Scarcity |
-| Human Resources / People Ops | Priya Nair | Benefits enrollment deadline, updated policy acknowledgment | Authority / Compliance |
-| Finance / Payroll Specialist | Lena Fisher | Direct deposit / payroll portal update, vendor bank change | Reciprocity / Urgency |
-| Operations / Supply Chain Lead | Kwame Osei | Carrier shipment hold, warehouse portal credential reset | Urgency / Social Proof |
-| Marketing / Communications | Dana Brooks | Brand asset portal access, campaign analytics login | Curiosity / Liking |
+## Validated Personas & Recon-Anchored Lure Themes
+| Role Archetype | Persona | Confirmed Email / Handle | Recon-Anchored Lure Theme | Likely Influence Principle |
+|---|---|---|---|---|
+| Chief Financial Officer (CFO) | Marcus Webb | `marcus.webb@target.se-lab.test` (inferred) | Q2/Q3 Cascade Freight Solutions contract/wire approval, quarterly audit sign-off | Authority / Urgency |
+| Finance Lead | Priya Nair | `priya.nair@target.se-lab.test` | Cascade Freight Solutions or Kestrel Payments vendor invoice bank-change approval | Authority / Reciprocity |
+| IT Administrator | Omar Reyes | `omar.reyes@target.se-lab.test` | Okta admin console / VPN gateway (`vpn.target.se-lab.test`) urgent certificate/SSO alert | Urgency / Scarcity |
+| HR Manager | Lena Fisher | `lena.fisher@target.se-lab.test` | Q3 Finance Analyst hiring / benefits enrollment portal update | Authority / Compliance |
+| Principal Engineer | Nadia Harper | `nharper@target.se-lab.test` / `nharper-adm` | Okta migration SHA-1 password rotation, Grafana debug alert | Urgency / Authority |
+| Software Engineer | Kwame Osei | `kwame.osei@target.se-lab.test` / `kosei` | GitLab CE pipeline #4287 failure or `/api/v2/internal/employees` review | Social Proof / Urgency |
+| Software Engineer | Maria Silva | `maria.silva@target.se-lab.test` / `msilva` | Grafana alert or `/var/backups/inventory-2024-q1.sql` PII cleanup ticket | Urgency / Compliance |
+| Sales | Dana Brooks | `dana.brooks@target.se-lab.test` | D2C order / Kestrel Payments settlement portal login | Curiosity / Liking |
 
 ## Threat Agents
-- Attacker: Engagement team simulating a threat actor
-- Target: Any persona associated with Meridian Outfitters
+- Attacker: Engagement team simulating an external threat actor
+- Target: Confirmed Meridian Outfitters personnel (`target.se-lab.test`)
 
 ## Attack Vectors (Planned)
 | Vector | Technique | Description |
 |--------|-----------|-------------|
 | Email phishing | T1566.002 | Phishing emails with malicious links to GoPhish landing pages |
 | Landing page | T1078.001 | Credential harvesting form on GoPhish-hosted landing pages |
-| Vishing | T1566.003 | Voice phishing follow-up using pretexts |
+| Vishing | T1566.003 | Voice phishing follow-up using recon-anchored pretexts |
 
 ## MITRE ATT&CK Scope Matrix
 | Stage | Technique ID | Technique Name |
