@@ -1,0 +1,5 @@
+pretext_id,pretext_name,target_role,principle,believability,relevance,urgency,detectability,total_score,selected_as
+P1,Okta SSO & VPN Gateway MFA Re-Enrollment,IT Admin & All Staff,Urgency / Authority,5,5,5,2,19,Lure A
+P2,Cascade Freight Q4 Remittance & Invoice Update,Finance Lead,Authority / Urgency,5,4,4,2,17,Lure B
+P3,GitLab CE PAT Expiry & CI/CD Pipeline Alert,Software Engineer,Commitment / Urgency,4,3,4,2,15,Reserve
+P4,M365 Shared Requisition & Candidate Packet,HR Manager & Sales,Reciprocity / Liking,4,3,2,3,12,Not Selected
