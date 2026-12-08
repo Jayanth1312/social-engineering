@@ -1,0 +1,14 @@
+campaign_id,email,time,message,details
+1,,2026-12-08T15:36:22.710392246Z,Campaign Created,
+1,priya.nair@target.se-lab.test,2026-12-08T15:36:22.735191256Z,Email Sent,
+1,omar.reyes@target.se-lab.test,2026-12-08T15:36:22.755130694Z,Email Sent,
+1,lena.fisher@target.se-lab.test,2026-12-08T15:36:22.768739614Z,Email Sent,
+1,kwame.osei@target.se-lab.test,2026-12-08T15:36:22.784183287Z,Email Sent,
+1,dana.brooks@target.se-lab.test,2026-12-08T15:36:22.797541905Z,Email Sent,
+1,priya.nair@target.se-lab.test,2026-12-08T15:36:23.85466015Z,Email Opened,"{""payload"":{""rid"":[""dYtm3vM""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""python-requests/2.34.2""}}"
+1,priya.nair@target.se-lab.test,2026-12-08T15:37:15.699307652Z,Clicked Link,"{""payload"":{""rid"":[""dYtm3vM""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""python-requests/2.34.2""}}"
+1,lena.fisher@target.se-lab.test,2026-12-08T15:37:16.02764698Z,Email Opened,"{""payload"":{""rid"":[""r2jU48x""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""python-requests/2.34.2""}}"
+1,lena.fisher@target.se-lab.test,2026-12-08T15:37:16.340726339Z,Clicked Link,"{""payload"":{""rid"":[""r2jU48x""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""python-requests/2.34.2""}}"
+1,lena.fisher@target.se-lab.test,2026-12-08T15:37:16.695065232Z,Submitted Data,"{""payload"":{""password"":[""FAKE-LAB-SIM-PASSWORD-2026""],""rid"":[""r2jU48x""],""username"":[""lab-sim-lena.fisher@example.invalid""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""python-requests/2.34.2""}}"
+1,dana.brooks@target.se-lab.test,2026-12-08T15:37:17.057261027Z,Email Opened,"{""payload"":{""rid"":[""f3uNnWB""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""python-requests/2.34.2""}}"
+1,dana.brooks@target.se-lab.test,2026-12-08T15:37:17.377597116Z,Clicked Link,"{""payload"":{""rid"":[""f3uNnWB""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""python-requests/2.34.2""}}"

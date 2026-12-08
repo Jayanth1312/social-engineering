@@ -1,0 +1,11 @@
+campaign_id,email,time,message,details
+2,,2026-12-08T15:36:23.31232013Z,Campaign Created,
+2,priya.nair@target.se-lab.test,2026-12-08T15:36:23.32498402Z,Email Sent,
+2,omar.reyes@target.se-lab.test,2026-12-08T15:36:23.336680896Z,Email Sent,
+2,lena.fisher@target.se-lab.test,2026-12-08T15:36:23.349679086Z,Email Sent,
+2,kwame.osei@target.se-lab.test,2026-12-08T15:36:23.361326331Z,Email Sent,
+2,dana.brooks@target.se-lab.test,2026-12-08T15:36:23.372374235Z,Email Sent,
+2,omar.reyes@target.se-lab.test,2026-12-08T15:38:09.287698908Z,Email Opened,"{""payload"":{""rid"":[""zn5M4OY""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""python-requests/2.34.2""}}"
+2,omar.reyes@target.se-lab.test,2026-12-08T15:38:09.600266842Z,Clicked Link,"{""payload"":{""rid"":[""zn5M4OY""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""python-requests/2.34.2""}}"
+2,omar.reyes@target.se-lab.test,2026-12-08T15:38:09.964791136Z,Submitted Data,"{""payload"":{""password"":[""FAKE-LAB-SIM-PASSWORD-2026""],""rid"":[""zn5M4OY""],""username"":[""lab-sim-omar.reyes@example.invalid""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""python-requests/2.34.2""}}"
+2,kwame.osei@target.se-lab.test,2026-12-08T15:38:10.378853709Z,Email Opened,"{""payload"":{""rid"":[""wvXepjm""]},""browser"":{""address"":""172.18.0.1"",""user-agent"":""python-requests/2.34.2""}}"
