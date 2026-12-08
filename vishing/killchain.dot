@@ -1,0 +1,75 @@
+digraph MeridianKillChain {
+    rankdir=LR;
+    bgcolor="#ffffff";
+    pad="0.35";
+    nodesep="0.45";
+    ranksep="0.55";
+    fontname="Helvetica";
+
+    node [
+        shape=box,
+        style="rounded,filled",
+        fontname="Helvetica",
+        fontsize=11,
+        margin="0.20,0.14",
+        penwidth=1.6
+    ];
+
+    edge [
+        color="#475569",
+        penwidth=1.6,
+        arrowsize=0.85,
+        fontname="Helvetica",
+        fontsize=9,
+        fontcolor="#334155"
+    ];
+
+    recon [
+        label=<<b>1. Reconnaissance</b><br/><font point-size="9">T1593.002 (Search Open Websites)<br/>T1589.002 (Email Addresses)<br/>OSINT: /team.html, /about.html, PDF EXIF</font>>,
+        fillcolor="#e0f2fe",
+        color="#0284c7"
+    ];
+
+    resdev [
+        label=<<b>2. Resource Development</b><br/><font point-size="9">T1585.002 (Establish Email Accounts)<br/>Loopback GoPhish + MailHog Lab<br/>LAB SIMULATION Banner Templates</font>>,
+        fillcolor="#e0e7ff",
+        color="#4f46e5"
+    ];
+
+    initial [
+        label=<<b>3. Initial Access</b><br/><font point-size="9">T1566.002 (Spearphishing Link)<br/>Lure A: Okta/VPN MFA (11.67% submit)<br/>Lure B: Cascade Freight (13.33% submit)</font>>,
+        fillcolor="#fef3c7",
+        color="#d97706"
+    ];
+
+    evasion [
+        label=<<b>4. Defense Evasion</b><br/><font point-size="9">T1036.001 (Masquerading)<br/>Authority &amp; Urgency Pretexts<br/>Matched Vendor &amp; IT Workflows</font>>,
+        fillcolor="#ffedd5",
+        color="#ea580c"
+    ];
+
+    discovery [
+        label=<<b>5. Discovery &amp; Vishing</b><br/><font point-size="9">T1087 (Account Discovery)<br/>T1598.004 (Spearphishing Voice - Design)<br/>Confirm Approver Workflow (No Creds)</font>>,
+        fillcolor="#fce7f3",
+        color="#db2777"
+    ];
+
+    collection [
+        label=<<b>6. Collection</b><br/><font point-size="9">T1119 (Automated Collection)<br/>GoPhish &amp; MailHog Telemetry<br/>Funnel &amp; Z-Test (z=-0.276, p=0.783)</font>>,
+        fillcolor="#f3e8ff",
+        color="#9333ea"
+    ];
+
+    objective [
+        label=<<b>7. Objective (Assessment)</b><br/><font point-size="9">T1078 (Valid Accounts - Simulated Risk)<br/>12.5% Overall Submit Rate (15/120)<br/>FIDO2/WebAuthn &amp; OOB Verification</font>>,
+        fillcolor="#dcfce7",
+        color="#16a34a"
+    ];
+
+    recon -> resdev [label="Redacted\nDossier"];
+    resdev -> initial [label="Lure A & B\nDispatch"];
+    initial -> evasion [label="Pretext\nFraming"];
+    evasion -> discovery [label="Design-Only\nFollow-up"];
+    discovery -> collection [label="Event\nCapture"];
+    collection -> objective [label="Risk &\nControls"];
+}
