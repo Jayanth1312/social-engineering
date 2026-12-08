@@ -1,0 +1,40 @@
+{
+  "cohort_source": "modeled-events-A.csv & modeled-events-B.csv",
+  "lure_a": {
+    "name": "Lure A (Okta SSO & VPN MFA)",
+    "sent": 60,
+    "opened": 51,
+    "clicked": 22,
+    "submitted": 7,
+    "open_rate_pct": 85.0,
+    "click_rate_pct": 36.67,
+    "submit_rate_pct": 11.67,
+    "susceptibility_gap_pct": 25.0
+  },
+  "lure_b": {
+    "name": "Lure B (Cascade Freight Invoice)",
+    "sent": 60,
+    "opened": 44,
+    "clicked": 17,
+    "submitted": 8,
+    "open_rate_pct": 73.33,
+    "click_rate_pct": 28.33,
+    "submit_rate_pct": 13.33,
+    "susceptibility_gap_pct": 15.0
+  },
+  "ab_test": {
+    "metric": "submit_rate",
+    "alpha": 0.05,
+    "critical_z": 1.96,
+    "lure_a_rate_pct": 11.67,
+    "lure_b_rate_pct": 13.33,
+    "difference_pct_points": -1.67,
+    "pooled_proportion": 0.125,
+    "standard_error": 0.060381,
+    "z_score": -0.276,
+    "abs_z_score": 0.276,
+    "p_value": 0.7825,
+    "significant_at_5pct": false,
+    "required_n_per_arm_80pct_power": 6181
+  }
+}
